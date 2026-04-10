@@ -1,0 +1,158 @@
+{
+  "audit": {
+    "methodology": "The Aleph Engine: Grand Unified Meta-Analysis Equation (GUME)",
+    "timestamp": "2026-04-10T06:41:19.364287"
+  },
+  "data": [
+    {
+      "drug": "Statins (CHD)",
+      "target_iso": "USA",
+      "base_hr": 0.7,
+      "dml_hr": 0.7,
+      "aleph_score": 27.999999999999996,
+      "metrics": {
+        "dag_reliability": 98.0,
+        "w2_alignment": 0.0,
+        "e_stat_strength": 1.4285714285714286,
+        "quantum_entropy": 0.0,
+        "niche_overlap": 1.0,
+        "tda_bottleneck": 0.0,
+        "cusp_potential": 0.01409184,
+        "eddington_hr": 0.7062697231408829,
+        "haytham_bounds": [
+          0.7,
+          0.7
+        ],
+        "conformal_pi": [
+          0.7,
+          0.7
+        ]
+      }
+    },
+    {
+      "drug": "SGLT2i (Diabetes)",
+      "target_iso": "NGA",
+      "base_hr": 0.65,
+      "dml_hr": 0.5275274665975821,
+      "aleph_score": 4.827354650170621,
+      "metrics": {
+        "dag_reliability": 92.0,
+        "w2_alignment": 37.26062264643467,
+        "e_stat_strength": 1.3816136577168687,
+        "quantum_entropy": 1.3506325031612978,
+        "niche_overlap": 0.8135593220338984,
+        "tda_bottleneck": 30.0,
+        "cusp_potential": 0.06085200684657478,
+        "eddington_hr": 0.5360298190150651,
+        "haytham_bounds": [
+          0.3529635078333839,
+          0.7020914253617803
+        ],
+        "conformal_pi": [
+          0.00024047596128780186,
+          1157.2268035631687
+        ]
+      }
+    },
+    {
+      "drug": "Statins (CHD)",
+      "target_iso": "KEN",
+      "base_hr": 0.7,
+      "dml_hr": 0.5705745872253689,
+      "aleph_score": 3.743013360996582,
+      "metrics": {
+        "dag_reliability": 98.0,
+        "w2_alignment": 59.8866178707731,
+        "e_stat_strength": 1.3252640638629307,
+        "quantum_entropy": 1.349547371803507,
+        "niche_overlap": 0.9131646157418157,
+        "tda_bottleneck": 54.0,
+        "cusp_potential": 0.045138871420647764,
+        "eddington_hr": 0.5786348864453014,
+        "haytham_bounds": [
+          0.3808609263137513,
+          0.7602882481369866
+        ],
+        "conformal_pi": [
+          0.00021180211363714405,
+          1537.0732331082227
+        ]
+      }
+    },
+    {
+      "drug": "Aspirin (Prev)",
+      "target_iso": "IND",
+      "base_hr": 0.88,
+      "dml_hr": 0.7260541995811166,
+      "aleph_score": 3.1717385787851873,
+      "metrics": {
+        "dag_reliability": 85.0,
+        "w2_alignment": 52.39920800928198,
+        "e_stat_strength": 1.173446736768562,
+        "quantum_entropy": 1.3629252858758965,
+        "niche_overlap": 0.9120084558685972,
+        "tda_bottleneck": 47.0,
+        "cusp_potential": 0.006418188472464912,
+        "eddington_hr": 0.7318883188215998,
+        "haytham_bounds": [
+          0.4839152449089594,
+          0.9681931542532738
+        ],
+        "conformal_pi": [
+          0.00026420789547795803,
+          1995.2269018143513
+        ]
+      }
+    },
+    {
+      "drug": "MRA (Heart Fail)",
+      "target_iso": "SOM",
+      "base_hr": 0.75,
+      "dml_hr": 0.611981176371562,
+      "aleph_score": 2.368200287631936,
+      "metrics": {
+        "dag_reliability": 88.0,
+        "w2_alignment": 70.89001340104261,
+        "e_stat_strength": 1.2406195217394143,
+        "quantum_entropy": 1.3773481644061518,
+        "niche_overlap": 0.8295306388526729,
+        "tda_bottleneck": 64.0,
+        "cusp_potential": 0.025349415654833278,
+        "eddington_hr": 0.6195403724391939,
+        "haytham_bounds": [
+          0.39206389006645076,
+          0.8318984626766733
+        ],
+        "conformal_pi": [
+          2.267593611396001e-06,
+          165162.2929042187
+        ]
+      }
+    },
+    {
+      "drug": "Ivermectin (COVID)",
+      "target_iso": "BRA",
+      "base_hr": 0.45,
+      "dml_hr": 0.3957664622222369,
+      "aleph_score": 2.2274902476178995,
+      "metrics": {
+        "dag_reliability": 12.0,
+        "w2_alignment": 11.345571823403173,
+        "e_stat_strength": 1.937931124326785,
+        "quantum_entropy": 1.201017995831791,
+        "niche_overlap": 0.8952829012961117,
+        "tda_bottleneck": 7.0,
+        "cusp_potential": 0.16287539001443763,
+        "eddington_hr": 0.4050447561504118,
+        "haytham_bounds": [
+          0.30769634493526854,
+          0.4838365795092052
+        ],
+        "conformal_pi": [
+          0.07836276390789204,
+          1.9987948970765006
+        ]
+      }
+    }
+  ]
+}
